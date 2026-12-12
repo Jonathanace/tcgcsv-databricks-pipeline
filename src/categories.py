@@ -20,7 +20,7 @@ CATEGORIES_SCHEMA = """
 
 
 @dp.materialized_view(
-    name="categories_bronze",
+    name="tcgcsv.bronze.categories",
     comment="TCGplayer categories",
     schema=CATEGORIES_SCHEMA,
 )
