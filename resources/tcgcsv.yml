@@ -1,10 +1,13 @@
 resources:
   pipelines:
     tcgcsv_ingest:
-      name: categories_ingest
+      name: tcgcsv_ingest
       catalog: ${var.catalog}
       schema: ${var.schema}
       serverless: true
       libraries:
         - file:
             path: ../src/categories.py
+
+        - file:
+            path: ../src/groups.py
